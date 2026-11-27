@@ -1,0 +1,23 @@
+# Go
+/izin
+/izin.exe
+/bin/
+*.test
+*.out
+coverage.html
+
+# Data lokal
+/data/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# Editor dan OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env
